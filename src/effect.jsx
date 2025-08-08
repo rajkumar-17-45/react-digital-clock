@@ -17,7 +17,7 @@ function MyEffect() {
   const seconds = String(time.getSeconds()).padStart(2, "0");
   const ampm = time.getHours() >= 12 ? "PM" : "AM";
 
-  // Pre-generate particle positions to avoid Math.random() during render
+  
   const particles = useMemo(() => {
     return Array.from({ length: 20 }, (_, i) => ({
       id: i,
@@ -34,7 +34,7 @@ function MyEffect() {
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
-        {/* Background effects */}
+        {}
         <div className="background-effects">
           <div className="floating-orbs">
             <div className="orb orb-1"></div>
@@ -51,7 +51,7 @@ function MyEffect() {
           </div>
         </div>
 
-        {/* Main clock display */}
+        {}
         <div className="clock-display">
           <div className="time-container">
             <div className="time-segment hours">
@@ -85,7 +85,7 @@ function MyEffect() {
           </div>
         </div>
 
-        {/* Glow effects */}
+        {}
         <div className="glow-effects">
           <div className="center-glow"></div>
           <div className="corner-glow corner-1"></div>
@@ -94,7 +94,7 @@ function MyEffect() {
           <div className="corner-glow corner-4"></div>
         </div>
 
-        {/* Particle system */}
+        {}
         <div className="particle-system">
           {particles.map((particle) => (
             <div 
@@ -109,7 +109,7 @@ function MyEffect() {
           ))}
         </div>
 
-        {/* Shimmer effect */}
+        {}
         <div className="shimmer-effect"></div>
       </div>
     </div>
